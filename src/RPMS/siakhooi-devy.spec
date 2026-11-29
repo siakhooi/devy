@@ -1,5 +1,5 @@
 Name:           siakhooi-devy
-Version:        0.19.0
+Version:        0.20.0
 Release:        1%{?dist}
 Summary:        dev scripts for devcontainers/wsl
 
@@ -48,6 +48,14 @@ dev scripts for devcontainers/wsl
 %{_bindir}/urlencode
 
 %changelog
+* Sun Nov 29 2026 Siak Hooi <siakhooi@gmail.com> - 0.20.0
+- enhance: check-binaries add uv
+- add: git-zip-staged
+- add: ghapi
+- add: urlencode
+- fix bugs
+- refactor/reformat
+
 * Sat Jul 25 2026 Siak Hooi <siakhooi@gmail.com> - 0.19.0
 - bin add: git-branch
 - bin add: gh-repo-create
